@@ -53,7 +53,7 @@ Até que esse ano eu resolvi finalmente arregaçar as mangas e fazer uma convers
 
 ## IA
 
-O uso de inteligencia artificial está em todos os lugares hoje em dia, mas ela não foi usada nesse projeto. O código desse jogo foi escrito por mim, por pior que ele seja. Vou liberar o código fonte no futuro, mas sinceramente não existe nada de interessante nele, é feio e mal otimizado. Eu não sou programador, ele foi feito como um hobby.
+O uso de inteligência artificial está em todos os lugares hoje em dia, mas ela não foi usada nesse projeto. O código desse jogo foi escrito por mim, por pior que ele seja. Vou liberar o código fonte no futuro, mas sinceramente não existe nada de interessante nele, é feio e mal otimizado. Eu não sou programador, ele foi feito como um hobby.
 
 ## Voce precisa de uma cópia do jogo
 
@@ -63,3 +63,42 @@ Sim, procure online ou compre em algum sebo, mas voce precisa de uma cópia do j
 - Comprima o conteúdo da pasta onde voce instalou o jogo em um arquivo chamado "showdomilhaovol3.zip". O conteúdo do arquivo deve conter a seguinte estrutura:
 <P align='center'><img width="197" height="479" alt="image" src="https://github.com/user-attachments/assets/859e88a1-c296-4210-8cdf-e173c5235c84" /></P>
 Os arquivos ocx possuem as perguntas e respostas, enquanto as pastas "audios", "img", "sons" e "videos" possuem os arquivos que serão convertidos para serem usados no Dreamcast.
+
+## Converta os Arquivos
+
+Acesse o Google Colab em https://colab.research.google.com/drive/1WTADb1ngIkHgKqGyNduazW2eau4d5yXL#scrollTo=mdoQ9pdkI8cc e siga as instruções para obter o arquivo .cdi do jogo.
+
+## Como Jogar
+
+Show do Milhão não tem muitos segredos, a idéia é responder todas as perguntas sem errar, até ganhar o prêmio de 1 milhão de reais. Você pode acertar as perguntas, errar, pular, desistir, ou pedir ajuda.
+
+- Tela inicial:
+  <P align='center'><img width="320" height="240" alt="telainicial" src="https://github.com/user-attachments/assets/31292af3-bacb-4f00-b310-1c86d3f33167" /></P>
+
+Na tela inicial há três opções: Jogar, Regras e Sair. Use o botão "A" para confirmar sua escolha.
+
+Regras exibe um resumo básico das regras:
+<p align='center'><img width="320" height="240" alt="regras" src="https://github.com/user-attachments/assets/f3a79a36-09c9-4a6e-868c-2d2bcc381eed" /></p>
+
+Sair, volta para o menu inicial do Dreamcast.
+
+Ao escolher Jogar, você deve escolher o assunto das perguntas. Se escolher "Todos", você enfrentará perguntas de todos os assuntos misturados.
+<p align='center'><img width="320" height="240" alt="assuntos" src="https://github.com/user-attachments/assets/c8bf4fdc-ff9a-4fb0-8144-9b4ab4f74457" /></p>
+
+Após escolher o assunto, você deverá entrar seu nome. Use o direcional para escolher as letras, o botão "A" para selecioná-las e o botão "B" para apagar a letra previamente escolhida. Cliquem em 'fim' para continuar.
+<p align='center'><img width="320" height="240" alt="Screenshot 2026-11-22 at 5 41 01 PM" src="https://github.com/user-attachments/assets/762aac5d-a919-4c86-96fd-00e4c3958d48" /></p>
+
+A próxima tela exibe a pontuação do do jogo. Se você tiver um VMU conectado em seu Dreamcast, a sua pontuação será salva toda vez que terminar um jogo, seja ganhando, perdendo, ou desistindo. Salvar a pontuação no VMU é algo experimental, então sugiro usar um VMU vazio para não correr riscos de corromper outros saves.
+
+<P align='center'><img width="320" height="240" alt="Screenshot 2026-11-22 at 5 41 28 PM" src="https://github.com/user-attachments/assets/07a2d6fb-82a4-4c26-88ad-1e05ad6ca9fb" /></P>
+
+## Diferenças
+
+Eu fiz essa conversão jogando a versão original de PC, logo existem algumas diferenças de jogabilidade, sons, tempo, etc.:
+
+- Não usa-se o mouse, e sim o controle.
+- A tela para entrar o nome é nova, diferente do jogo original
+- Os vídeos não ocupam a tela toda como no original, a qualidade deles são muito baixas e acho que ficam melhores menores.
+- O contador de tempo que no original é um losango vermelho foi covertida para uma barra dourada.
+- A opção de "zerar o placar" não foi implementada. Ao invés disso você pode apagar o save de seu VMU.
+
